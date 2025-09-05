@@ -1,0 +1,22 @@
+```css
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.links {
+  margin-top: 0.5rem;
+}
+
+.links a {
+  color: white;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}

@@ -1,0 +1,25 @@
+```css
+.carousel {
+  overflow: hidden; /* Nasconde gli elementi che escono dai bordi */
+  /* Aggiungi qui gli stili per la navigazione del carosello (frecce, punti, etc.) */
+}
+
+.slide {
+  /* Stili per ogni singola testimonianza */
+  padding: 1rem;
+  text-align: center;
+  background-color: #f0f0f0;
+  margin-bottom: 1rem;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.author {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+/* Aggiungi altri stili per la responsività e l'aspetto del carosello */
